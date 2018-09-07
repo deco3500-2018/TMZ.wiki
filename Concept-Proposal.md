@@ -49,6 +49,18 @@ Social software should facilitate and support social interaction through spatial
 
 
 ## Target Audience
+With consideration of Team TMZ's heritage and background, we have found that the migrants who reside in Australia will research upon and treated as the primary target audience of the application.
+
+This project will address into two groups, the host and the guest. 
+
+For the host: 
+The host will target on Australian-born or has been familiar with the Australian culture or in a particular area. The main group of the host will be the university students, young professionals that is the new generation in the contribution of the society; they are the most representative group to speak for this country. In this project, they will mainly share their spirits by repost link or news that happened within Australia, sharing the newest updates from their society to enrich the trendy stuff that is fresh among young adults. Meanwhile, the host will also target on middle-aged people where they mainly have a stable life with family, they are more mature compared to the younger generation. Due to stability in life, they often take in home stay students and are able to provide insight from their relationship with immigrants and how they faced hardship as students in a new environment. In this project, the older generation will contribute more to their cultural values, their life attitudes and beliefs. They are the mainstay of labour relations in this country.
+
+The reason of the target audience includes the middle-aged people is because we expect those people have more on life experience that could be of more significant assistance to others in guiding immigrants or tourists in their journey of ascension.
+
+For the guest:
+For the guest, the project will target mainly on young international students who are studying in high school or university and the new immigrants where some of them has established a new family and ready to spend their lifetime in Australia. For the international students, most of them are new to this country and encounter with different culture background. By taking part in this project, they would able to access and to understand the Australian cultural values from the person closest to the local life. For the new immigrants' user, they could use this app could integrate better into local society, and have a better understanding of local cultural values. Thus, the users could contribute their bit to approach a better and more harmonious society. On another hand, this application could help assist the tourists who came to visit Australia in a short period. The tourist from different countries could explore the city from the recommendation in local perspective; this can be a unique travelling experience and show the Australian value internationally. 
+
 
 ## Plan of Work
 
