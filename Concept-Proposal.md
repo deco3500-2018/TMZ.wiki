@@ -111,6 +111,8 @@ The following existing solutions listed below, have either (1) used different te
 Concept-related solutions:
 LikeALocal and SpottedByLocals:  These two currently existing solutions are presented as mobile applications or websites for users to access when convenient. From our design opportunity, it was stated that the most suited platform for our concept would be a mobile application, due to its wide accessibility and versatility. These applications have presented as solutions for tourists and foreigners as it allows users to search for tips and tours based on the searched city. Both applications consist of features such as interactive maps showing different nearby suggested locations, personalised tours by hand-picked locals and a favourite-rating system where users are able to ‘favourite’ their preferred locations around the city. From the analysis of both applications, it can be stipulated that both LikeALocal and SpottedByLocals, are more centred around and focused to English speaking tourists rather than immigrants or refugees due to its lack of translative technology and functionalities that cater to non-english speaking users.
 
+![](https://www.google.com.au/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwili7KAmKjdAhXWBIgKHbLqAJoQjRx6BAgBEAU&url=https%3A%2F%2Fwww.fluentlanguage.co.uk%2Fblog%2Fhellotalk-language-exchange-app-review&psig=AOvVaw28d9cYXrztt3gbM5K2RY19&ust=1536385326304728)
+
 Language Chatting Applications:
 HelloTalk and DuoLingo: These are two 1:1 chat-based applications that help users communicate among different cultures and learn a language through chatting with native speakers around the world. The concept behind these applications demonstrate a similar direction in breaking the cultural barriers and bridging the communication gap between foreigners and locals. The applications include features such as translation tools, video chats with multi-lingual professionals and lessons/tutorials to improve and learn different languages. From this concept, we’re able to distinguish the key features that have been successfully implemented in helping foreigners, immigrants and refugees in connecting with local culture.  
 
@@ -157,6 +159,14 @@ Pyke and Dang. “‘FOB’ and ‘Whitewashed’: Identity  and Internalized R
 
 Tallet, Olivia P. “Undocumented Immigrants Turn to Technology to Avoid Arrests - HoustonChronicle.Com,” April 16, 2018. 
  https://www.houstonchronicle.com/news/article/New-mobile-app-helps-immigrants-at-risk-12833276.php.
+
+Travel Tips from Real Locals - Like a Local Guide. (2018). Retrieved from https://www.likealocalguide.com/
+
+Spotted by Locals: city guides by insiders. (2018). Retrieved from https://www.spottedbylocals.com/
+
+Introducing: Spotted By Locals. (2018). Retrieved from http://yabangee.com/introducing-spotted-locals/
+
+Cable, K. (2018). A Complete Review of the HelloTalk Language Exchange App. Retrieved from https://www.fluentlanguage.co.uk/blog/hellotalk-language-exchange-app-review
 
 ## Appendix
 
