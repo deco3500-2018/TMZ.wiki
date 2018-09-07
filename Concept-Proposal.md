@@ -2,15 +2,15 @@
 
 
 # Table of Contents
-Introduction
-Domain/ Problem Space
-Design Opportunity/ Concept
-Target Audience
-Plan of Work
-Existing Solutions
-SCORE Analysis
-Appendix
-References
+* Introduction
+* Domain/ Problem Space
+* Design Opportunity/ Concept
+* Target Audience
+* Plan of Work
+* Existing Solutions
+* SCORE Analysis
+* Appendix
+* References
 
 
 ## Introduction
@@ -89,6 +89,14 @@ For the guest, the project will target mainly on young international students wh
 
 
 ## Plan of Work
+The course in which the project is being produced has deliverables that should be met, alongside the general design progress that should occur throughout the development of the project. The aim is to produce a proof-of-concept prototype at the end of the semester. As of today on the 7th of September, 2018 (week 7), the next deliverable will be the stands ups in week 9 and week 11. The team have decided that the initial requirements and design should be completed within the next week, completing user research and results analysis to justify and create design decisions that will finalise the functions that the application will need for the first iteration. 
+
+The design prototype will be created on proto io, and all files to be communicated through Facebook Messenger and Google Drive. Two main methods of domain discovery will be conducted to users; observations will be used to collect qualitative data where inferences made by the observer can provide informed decisions, whereas interviews will result in both qualitative and quantitative information. The interviews will take place with both hosts and guest, where when interviewing hosts, there will be the underlying assumption that they have, to an extent, successfully assimilated while using predominantly English when communicating with others. As English comprehension is a necessary tool due to being Australia’s national language, it is only appropriate that these guidelines are set. The experience that they have may also be questioned, such as where they were born, how long they lived there, what they experienced in their home country, when/why they moved to Australia, and how difficult the transition was. In the case of a homestay parent who may include born and raised Australians or of European/ western descent, a different approach will be taken in order to understand who they have helped and how they understand the assimilation experience. The type of immigrant should also be clarified, as refugees of war, international students completing their Masters degree, or exchange students who will only be in Australia for a short period of time all have different circumstances for entering Australia and will therefore have different requirements and desires that will influence design decisions. These open questions may lead to further conversation that may be outside of the interview questions, so all responses should be recorded regardless of their importance or usefulness. Quantitative data will take form as tallies with closed questions such as “how strongly do you feel you are ethnic or whitewashed”, “how well have you assimilated out of 10”, “how long did it take for you to feel that you were accepted as an Australia?”. Observations will provide insight on the segregation between international students and simply ethnic immigrants in a setting like a university campus or other areas of leisure to draw understanding of who speaks what language, how many people interact and the general identification of what race they area. This will align against the idea of a migrant sphere, where international students are often seen with other international students due to the same cultural beliefs and attitudes creating a safe comfort zone (Bettina Ribes-Gil). A university campus may be  most appropriate but in field observations should not take place in an area of study, e.g. library, building  where lectures are held. The locations mentioned are often populated with teams doing coursework, where  team members are often assigned and have the limitation of who can join a team in accordance to course  enrolment. Places of leisure or even food courts on a university campus can find groups of friends who meet  each other for lunch or general conversation and provide a more accurate view of how immigrants associate  themselves to other immigrants and/or those of European descent, ie. those who are immediately accepted  in a dominantly “white’ environment.  
+
+The stand up in week 9 should be representative of the design process, with the prototyping and evaluation to be completed by week 10 in order to reflect upon all work for the week 11 stand up. Further iteration and evaluation should be completed through weeks 11 and 12, focusing on improvement of design and beginning to implement functionality with a fully finalised justification of the concept if any domain research is to occur. The final prototype is to be presented in week 13, with the overall design complete and the functionality showing the most important aspects of the application, which will be the communication portal and a map that uses AR, much like Pokemon Go. As it is a proof-of-concept deliverable, the outcome should refer back to project aims as described in the design opportunity. 
+
+Following the deliverables and general timeline, a scrum methodology would be a useful framework to work with, however, due to the having roles in the team, we feel it would be best to plan work depending on the team’s strengths and weaknesses. The goals and duties that the team have placed individually will also allow them to focus on areas of the project, which may go against the scrum framework. 
+
 
 ## Existing Solutions
 Initially, our concept was originally developed through our combined interest and passion for our problem domain. As previously described, our main focus is to create a platform that connects immigrants to locals by sharing tips, advice and information about the local area.  Throughout our domain and concept research, it was important for us to find the most efficient and suitable solution; and that includes researching the different existing solutions that are currently available.
