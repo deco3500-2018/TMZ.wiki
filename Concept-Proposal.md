@@ -90,12 +90,21 @@ For the guest, the project will target mainly on young international students wh
 
 ## Bibliography
 ### Domain Research Articles ###
-****Article 1 -
-O’Dell, Carla, and Richard McDermott. “Overcoming Cultural Barriers to Sharing Knowledge.” Journal of Knowledge Management 5, no. 1 (March 1, 2001): 76–85. https://doi.org/10.1108/13673270110384428.
+****Article 1 -****
 
-****Article 2 -
-Tallet, Olivia P. “Undocumented Immigrants Turn to Technology to Avoid Arrests - HoustonChronicle.Com,” April 16, 2018. https://www.houstonchronicle.com/news/article/New-mobile-app-helps-immigrants-at-risk-12833276.php.
+O’Dell, Carla, and Richard McDermott. “Overcoming Cultural Barriers to Sharing Knowledge.” Journal of Knowledge Management 5, no. 1 (March 1, 2001): 76–85. 
 
-****Article 3 -
-Bettina Ribes-Gil. “Immigration and Language.” Multilingual Living, November 13, 2011. http://www.multilingualliving.com/2011/11/13/immigration-and-language/.
+https://doi.org/10.1108/13673270110384428.
+
+****Article 2 -****
+
+Tallet, Olivia P. “Undocumented Immigrants Turn to Technology to Avoid Arrests - HoustonChronicle.Com,” April 16, 2018. 
+
+https://www.houstonchronicle.com/news/article/New-mobile-app-helps-immigrants-at-risk-12833276.php.
+
+****Article 3 -****
+
+Bettina Ribes-Gil. “Immigration and Language.” Multilingual Living, November 13, 2011. 
+
+http://www.multilingualliving.com/2011/11/13/immigration-and-language/.
 
