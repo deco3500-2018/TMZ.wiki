@@ -14,6 +14,20 @@ References
 
 
 ## Introduction
+### Team TMZ
+While TMZ is only an abbreviation of our last names, it is not a representation of the creativity we are able to contribute to the implementation and development of our concept. A summary of the team members, their strengths and weaknesses, and what they hope to achieve through the project is detailed below for a better understanding of who will be working behind the scenes.
+
+### David Tran
+
+### Hamish Tran
+
+### Momoka Matsubara-Park
+As stated, my name is Momoka, often known as Mokes. My multicultural background involve my Japanese mother, South Korean father, and my first fifteen years being a New Zealand citizen. I have learnt to take advantage of my heritage, using it to empathise with migrant communities, alongside the values and beliefs of my parents, which include caring for others who are in situations that we aren’t aware of. 
+
+Studying a Bachelor of Information Technology with a focus on User Experience has provided me with skills of design, development, and user research. My aspirations for this course are to understand the ways technology affect our daily lives and participate in the discourse of the ever changing environment of technology and the design space, all the while improving my own personal design and development skills. Design skills include the understanding of the design process, with the ability to analyse user research for iteration purposes and later document them in an understandable manner. While these strengths are aspects that I wish to improve on further in this course, my weaknesses lie within programming and the general issue of time management. While I am competent in HTML and CSS, I find it difficult to use Javascript without using sources found on Google, e.g. stack overflow. Problem solving is a key skill of mine, but due to my lack in time management, it often interferes with the progress of individual work. Other areas that my poor time management influence are writing documents as I often over interpret criteria and create multiple drafts for the best possible outcome. I wish to use my strengths in user research analysis and front end development for the team’s project, as well as assisting others who are more proficient in programming so as to not slow the team down with my time management skills.
+
+
+### Rong Nemo Zhang
 
 ## Domain/ Problem Space
 
