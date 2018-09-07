@@ -9,9 +9,8 @@
 * Plan of Work
 * Existing Solutions
 * SCORE Analysis
+* Bibliography
 * Appendix
-* References
-
 
 ## Introduction
 ### Team TMZ
@@ -163,5 +162,4 @@ Tallet, Olivia P. “Undocumented Immigrants Turn to Technology to Avoid Arrests
 
 ### Appendices A
 ![Appendices A: Brainstorm](https://i.imgur.com/FuWtMXC.jpg)
-### Appendices B
 
