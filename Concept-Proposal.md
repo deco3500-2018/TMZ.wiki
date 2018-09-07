@@ -31,6 +31,22 @@ Studying a Bachelor of Information Technology with a focus on User Experience ha
 ### Rong Nemo Zhang
 
 ## Domain/ Problem Space
+Looking into a broad issue into today’s immigration community, expanding on the ideation of immigration, and how immigrants, despite knowing how to speak English, can face difficulties into mixing with a new community who have completely different values, beliefs, and attitudes. The problem space connecting with others and breaking cultural barriers (immigrants), social technology can be applied to aid those into feeling more accepted into a foreign culture by using local knowledge to change the immigrant narrative. Through domain research and further investigation into our immigrant target audience, we have discovered that the use of local knowledge can act as a remedy to an immigrant, such as international students or tourist, and their narrative. 
+
+As immigrants ourselves, we have experienced and understand that the experience of visitors of a country can often be limited to what is said through word of mouth. By the example of Mt Fuji, Japan, while many visit the very popular tourist site, there is what can be considered a level of exclusiveness to one area close to the base of the mountain, where images of Mt Fuji are often taken the best angle, but you wouldn’t know it unless someone told you. There is a large amount of local knowledge that could be beneficial in areas of sightseeing, food, and other areas of interest. 
+
+Considering feedback from tutors during the concept pitch, the target being immigrants “international students” it being a overly broad domain by including so many different types of users who have very different backgrounds. Decided to focus on a specific target audience 
+
+### O’Dell and McDermott, “Overcoming Cultural Barriers to Sharing Knowledge.” ###
+This article is relatable to our whole concept of overcoming cultural barriers to share knowledge. It explains how culture often seen as a key objective to effective knowledge sharing. This research contributes to how to proper to deal with cultural barriers, and effective methods to gather audience and possible solutions that we can apply to our concept. A study mentioned companies update their knowledge management to fit their culture, introducing knowledge management in a way that matches organisation’s style; so relating to our concept refers to introducing a interface that’s universal for everyone to know examples like the Pokemon go: Poke stops and Google Maps an app that’s something everyone is familiarize with. Next solution they building on existing networks people use in their daily work; this relatable getting users and host networking in order to gather theses “hidden tips”. What we can learnt from this, in the article mention the methods they used to what core values of the organisation are, like the target audience’s values, attitudes & beliefs. Gave a better understanding of the corporates attitudes and understandings and their motives of integrating cultural movement. Networking is important and a key factor for sharing knowledge. Understanding don’t assume users would share their ideas and insights which is referring to our “hidden tips” and to appeal something deeper. 
+
+
+### Tallet, “Undocumented Immigrants Turn to Technology to Avoid Arrests - HoustonChronicle.Com.” ###
+Oliva P.Tallet discuss in her article the use of technology in the current socio political context of undocumented immigrants who live and continue to arrive America today. Tallet mentions that smartphone applications are evolving in a era of much needed reinforcement, especially when dealing with arrests by immigration agents. This article relates to our concept more of a technological perspective and how social technology in the context of immigrant safety is essential. Context of existing solutions that are riding the same motivation of providing information and service targeted to immigrants; and being able to apply to this knowledge on how our concept can utilise this technological knowledge. What we learnt from this is best to develop an application or web-based app due to the discourse regarding existing application and their usefulness nowadays, alongside their popularity, indicate the communication via technology is valuable and are able to help immigrants regardless of their citizenship status. 
+
+
+### “Immigration and Language.” ###
+Immigration and Language article is focused about immigrants often left to discover multiple new facts such as a different culture. Ribes-Gil discusses these aspects in her article regarding immigration and the importance of language culture example of this is where employers fear migrants are unable to learn due to lack of ability to understand the local culture. This articles relates to our purpose of solution, aim for immigrants to settle into their adopted society and be able to achieve this through the language they speak. It also lists the issues within today’s society, example second generation immigrants may also face issues with parents influenced by social-cultural expectation. What we learnt from this article is the useful perception of immigrants and the importance of language, where our concept falls perfectly in place bring culture together and the learning process it. It encourages our audience to learn about the local culture, same goes with locals to learn immigrant’s linguistic background. This article shows how strongly language is a key factor aspect of an immigrant’s journey into integration and be used as a method of communication.
 
 ## Design Opportunity/ Concept
 When searching within the domain of immigrant mental health, the team came across the idea that there were different ways of approaching mental health, and how it could be remedied by early prevention. Technology has long been able to provide access to medical information, such as WebMD and free psychological help, however, the specific design opportunity that we have chosen to explore is to help immigrants assimilate into a culture that may prove difficult due to the different values, attitudes and beliefs of those who live in the host country. The project aims are specified by the team as designing and developing a tool that immigrants can use in order to assimilate successfully into their host country from within their comfort zone by communicating with those who have specialised knowledge and experience of an immigrant’s struggle and cater to their needs and desires.
@@ -70,5 +86,16 @@ For the guest, the project will target mainly on young international students wh
 
 ## References
 
-
 ## Appendix
+
+## Bibliography
+### Domain Research Articles ###
+****Article 1 -
+O’Dell, Carla, and Richard McDermott. “Overcoming Cultural Barriers to Sharing Knowledge.” Journal of Knowledge Management 5, no. 1 (March 1, 2001): 76–85. https://doi.org/10.1108/13673270110384428.
+
+****Article 2 -
+Tallet, Olivia P. “Undocumented Immigrants Turn to Technology to Avoid Arrests - HoustonChronicle.Com,” April 16, 2018. https://www.houstonchronicle.com/news/article/New-mobile-app-helps-immigrants-at-risk-12833276.php.
+
+****Article 3 -
+Bettina Ribes-Gil. “Immigration and Language.” Multilingual Living, November 13, 2011. http://www.multilingualliving.com/2011/11/13/immigration-and-language/.
+
