@@ -1,0 +1,1 @@
+I might put some links here just so we can get like some help from taht random g doc we did in class.
