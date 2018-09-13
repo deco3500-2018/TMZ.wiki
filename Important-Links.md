@@ -30,3 +30,12 @@ This is where we can put information about design decisions etc
 * [Firebase](https://firebase.google.com)
 * [NPM Modules](https://www.npmjs.com)
 * [Socket.io](https://socket.io/)
+
+VR/ AR Software
+AR
+* Android: [Google ARCore](https://developers.google.com/ar/develop/java.quickstart) 
+* iOS: https://developer.apple.com/arkit
+* Hiro markers - Jerome Etienne AR.js
+
+VR
+* [A-Frame] (https://aframe.io/docs/0.8.0/introduction)
