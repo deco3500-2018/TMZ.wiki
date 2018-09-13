@@ -38,4 +38,4 @@ AR
 * Hiro markers - Jerome Etienne AR.js
 
 ## VR
-* [A-Frame](https://aframe.io/docs/0.8.0/introduction)
+* [A-Frame](https://aframe.io/)
