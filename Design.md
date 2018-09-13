@@ -23,8 +23,9 @@ This is where we can put information about design decisions etc
 * [Origami](origami.design/)
 * [Invision Studio](invisionapp.com/studio)
 
-Web Based Prototype
-[Glitch](glitch.com)
-[Github Pages](check the github settings thing)
-[UQ Cloud](help.eait.uq.edu.au/smartos/webproject)
-[Firebase](https://firebase.google.com)
+## Web Based Prototype
+
+* [Glitch](glitch.com)
+* Github Pages
+* [UQ Cloud](help.eait.uq.edu.au/smartos/webproject)
+* [Firebase](https://firebase.google.com)
