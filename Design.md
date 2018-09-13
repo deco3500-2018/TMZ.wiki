@@ -12,7 +12,7 @@ This is where we can put information about design decisions etc
 * Paper prototyping
 
 
-##Different Mock Up Tools
+## Different Mock Up Tools
 
 * [Flinto](flinto.com)
 * [Proto.io](proto.io)
