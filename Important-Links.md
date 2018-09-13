@@ -37,5 +37,5 @@ AR
 * iOS: https://developer.apple.com/arkit
 * Hiro markers - Jerome Etienne AR.js
 
-## VR
+VR
 * [A-Frame](https://aframe.io/)
