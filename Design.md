@@ -1,2 +1,9 @@
-This is where we can put information about design decisions etc
+# Style Guide
 
+## Colour Palette
+
+## Logo
+
+# Paper Prototype
+
+# Digital Prototype
