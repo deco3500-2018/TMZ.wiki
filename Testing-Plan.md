@@ -1,6 +1,6 @@
 To test 40 participants with different background (see [Target Audience](https://github.com/deco3500-2018/TMZ/wiki/Target-Audience) ).
 
-#Testing Plan
+# Testing Plan
 
 General Questions
 * What do you think of the logo? which color do you think it fits the application? 
@@ -14,31 +14,31 @@ General Questions
 * Do you think this application could help you to understand more about Australian culture? Which function is the most useful? which one you think is less useful?
 * Additional suggestion regards on this application?
 
-##Paper Prototype Testing
+## Paper Prototype Testing
 This testing plan aims to test the DuoBud app from the guest side. DuoBud app aims for helping the new to country people such as new immigrants and international students. In this testing round, the guest will be using this application to reach the information provided by the host, the information includes the hosts' life experience or the hidden place sharing that could assimilate the new immigrants more get used to Australian local life. 
 
-###Preparation before participant arrives
+### Preparation before participant arrives
 Prepare devices, and seating for participant. Any other materials that will allow participant to feel more comfortable may also be prepared, e.g. food, water, cursor (instead of using trackpad for laptop).
 Organise testers in positions that do not seem intimidating or make participant feel uncomfortable.
 Do not let participant to see questionnaire until it is time to do so (see Questionnaire).
 
-###Introduction
+### Introduction
 Testers should begin to introduce themselves to the participant. If possible, make them feel comfortable by holding small conversation.
 Give high level idea of what they will be doing in their tasks, i.e. will require participant to use Audacity and complete simple activities.
 Consent is voluntary - you do not have to participate if you do not want to. If you wish to continue, you may sign the form.
 
-###Consent
+### Consent
 Ask participant to read, fill in, and sign consent form.
 Make sure they understand and if they have any questions, testers may ask.
 Once they have finished, testers are also required to sign. 
 
-###Instructions
+### Instructions
 Give participant more detailed instructions about the task they are to do (i.e. find, download, and use Audacity).
 Tell them how long you’ll give them to work on the task.
 Ask them to think out loud or to make comments as they work.
 See if there are any questions from participants before you get started, and answer questions.
 
-###Observation task
+### Observation task
 When the participant is ready, ask to start on the tasks
 1. Log in and fill in the details by guest
 2. Go to chat page and try to communicate with a host
@@ -51,7 +51,7 @@ Testers take handwritten notes as participant works, in accordance to role arran
 If participant is quiet, ask “what are you thinking now?” or “what are you planning to do?”, etc. 
 When time is up say, “great - we now have the information we need for that part of our session”.
 
-###Questionnaire
+### Questionnaire
 Ask participant to fill out our questionnaire. Clarify any points if required. 
 When participant is finished, tester must check over responses to make sure all parts have been filled out, answers are legible and related to subject.
 
@@ -64,10 +64,10 @@ When participant is finished, tester must check over responses to make sure all 
 * When editing your profile, do you think it’s clear to find the personal setting page? (yes/no)
 
 
-###Further data collection
+### Further data collection
 Ask any further questions or do any further interactions you might have planned
 
-###Closing
+### Closing
 Tell participant that the session is at an end.
 To iterate, all data collected is confidential and your data will be kept using a participant ID rather than a name. It will also not be used for any other purpose that has not been mentioned.
 Ask for final confirmation and thank participant for their time, and tell them that their data is valuable.
