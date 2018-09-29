@@ -4,7 +4,7 @@ Target Audience Clarification
 
 
 ## Language
-The languages users speak.
+The languages used. Do we need translations of the app? Is their english good enough to use their apps in English?
 
 ## Purpose in Australia
 International student, second generation with family.
