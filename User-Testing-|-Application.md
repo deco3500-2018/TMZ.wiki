@@ -2,6 +2,9 @@ To test 40 participants with different background (see [Target Audience](https:/
 
 # Testing Plan
 
+## Questions regarding Application
+
+
 General Questions
 * What do you think of the logo? which color do you think it fits the application? 
 * For the concept of the application, do you think it’s necessary to have two login process to distinguish guest/host?
