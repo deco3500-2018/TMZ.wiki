@@ -1,4 +1,4 @@
-To test 40 participants with different background (see [Target Audience](https://github.com/deco3500-2018/TMZ/wiki/Target-Audience) ).
+To test 40 participants with different background (see [Target Audience](https://github.com/deco3500-2018/TMZ/wiki/User-Testing-%7C-Target-Audience) ).
 
 # Testing Plan
 
