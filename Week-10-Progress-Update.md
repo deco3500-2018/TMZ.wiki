@@ -2,21 +2,21 @@
 
 
 ## David the leader
-User testing
-Search for new host/ list of contacts
+* User testing
+* Search for new host/ list of contacts
 
 ## Hamish 
-User testing
-General design (application navigation)
-Existing Solutions Analysis
+* User testing
+* General design (application navigation)
+* Existing Solutions Analysis
 
 ## Nemo
-User Testing
-Chat
-Contact list of existing contacts
+* User Testing
+* Chat
+* Contact list of existing contacts
 
 ## Momoka
-User Testing
-User Testing Analysis
-Map and Augmented Reality
+* User Testing
+* User Testing Analysis
+* Map and Augmented Reality
 
