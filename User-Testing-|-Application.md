@@ -1,5 +1,7 @@
 To test 40 participants with different background (see [Target Audience](https://github.com/deco3500-2018/TMZ/wiki/User-Testing-%7C-Target-Audience) ).
 
+Snapchat 15 seconds. Different types of chat. Only one message then wait then another. Change the message system experience fundamental aspects
+
 # Testing Plan
 
 ## Questions regarding Application
@@ -19,6 +21,8 @@ General Questions
 * What do you think of the setting page, is there any element you think the application should add on?
 * Do you think this application could help you to understand more about Australian culture? Which function is the most useful? which one you think is less useful?
 * Additional suggestion regards on this application?
+
+
 
 ## Paper Prototype Testing
 This testing plan aims to test the DuoBud app from the guest side. DuoBud app aims for helping the new to country people such as new immigrants and international students. In this testing round, the guest will be using this application to reach the information provided by the host, the information includes the hosts' life experience or the hidden place sharing that could assimilate the new immigrants more get used to Australian local life. 
