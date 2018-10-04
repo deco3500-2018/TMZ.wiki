@@ -8,7 +8,7 @@ To test 40 participants with different background (see [Target Audience](https:/
 
 
 General Questions
-* What do you think of the logo? which color do you think it fits the application? 
+* What do you think of the logo? which colour do you think it fits the application? 
 
 * For the concept of the application, do you think it’s necessary to have two login process to distinguish guest/host?
 * What do you think of the login process? Is there anything that makes you confuse for a moment? Could you specify in which element? do you think it’s necessary to connect with social media? For the login content, is there any information we can add on that could help the host know better about you?  
