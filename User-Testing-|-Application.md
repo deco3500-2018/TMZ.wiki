@@ -1,4 +1,4 @@
-To test 40 participants with different background (see [Target Audience](https://github.com/deco3500-2018/TMZ/wiki/User-Testing-%7C-Target-Audience) ).
+To test 40 participants with different background (see [Target Audience](https://github.com/deco3500-2018/TMZ/wiki/User-Testing-%7C-Target-Audience)).
 
 Snapchat 15 seconds. Different types of chat. Only one message then wait then another. Change the message system experience fundamental aspects
 
@@ -8,8 +8,6 @@ Snapchat 15 seconds. Different types of chat. Only one message then wait then an
 
 * The languages used. Do we need translations of the app? Is their english good enough to use their apps in English?
 
-
-General Questions
 * What do you think of the logo? which colour do you think it fits the application? 
 
 * For the concept of the application, do you think it’s necessary to have two login process to distinguish guest/host?
