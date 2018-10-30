@@ -11,9 +11,14 @@
 Done: Idea iteration and create a list of functions, facilitate things in detail such as  keep update progress on wiki, record down the ideas on paper so everyone could review it afterwards.
 * **To be ompleted:**  colour palette and logo design, do paper mock-up maybe discuss the positive and drawback and writing a video script
 ### Nemo:
-Done: Idea iteration and create a list of functions, user research from a guest perspective. Have done some interview of what the needs and wants of new immigration
+* **Completed:** Idea iteration and create a list of functions, user research from a guest perspective. Have done some interview of what the needs and wants of new immigration
 * **To be ompleted:**  writing a testing plan or testing the prototype from guest perspective plus video or research creating a high fidelity prototype in the end like deco2300
  
+![color_pattern](https://i.imgur.com/4lDNusF.png)
+![color_pattern](https://i.imgur.com/wlXJEvs.png)
+![color_pattern](https://i.imgur.com/nXaXg2v.png)
+![color_pattern](https://i.imgur.com/6zLCbxF.png)
+
  
 The previous week we had our presentation to introduce the team and the domain research and we were able to receive not only some feedback from our tutors but also gather further clarification of what we should be working on through the progress of other teams.
  
@@ -35,10 +40,6 @@ David discussed the core function of the mobile application.
 
 ![week8_1](https://i.imgur.com/asOmcVT.jpg)
 ![week8_2](https://i.imgur.com/vLpfdrZ.jpg)
-![color_pattern](https://i.imgur.com/4lDNusF.png)
-![color_pattern](https://i.imgur.com/wlXJEvs.png)
-![color_pattern](https://i.imgur.com/nXaXg2v.png)
-![color_pattern](https://i.imgur.com/6zLCbxF.png)
 
 
 
