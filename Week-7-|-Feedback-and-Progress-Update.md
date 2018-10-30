@@ -1,7 +1,7 @@
-## Week 7 design and process updates ##
+
 In week 7, we handed in the assessment 3 concept proposal. We also prepared a presentation to demonstrate our domain and concept, then received some feedback on our concept.
 
-## What we have done ## 
+## What we have done 
 Before the presentation, we divided the tasks to individuals. And create google slides so that everyone could work together and put bullet points on the script to ensure we didn't repeat each's task.
  
 During the presentation, while listening to the other group's demonstration, and we completed critiques relevant to each team. It's interesting to see the majority groups chosen the topic of fake news. However, there was one team that had a very similar domain we were worried that this may affect the grading on some extent.
