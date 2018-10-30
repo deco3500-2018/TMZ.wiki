@@ -1,6 +1,8 @@
 # Team Logo
 
 ## Initial Mock Ups
+A few design mock ups were made and decided upon by the group. No user testing was required as the logo was something would be chosen by the team as it represents the qualities and skills of the team as designers and developers. The name TMZ derives from our last names, with two Tran, one Matsubara-Park, and one Zhang. The initial design of the lightbulb branches off design and generic creativity while the trapezoid design stems from having clean minimalist designs that the team wanted to achieve. The third and fourth designs are based on the T being double, and the square shape replaced the rectangular as we discovered in our concept proposal presentations that a square would be easier to use than a elongated vertically challenged logo. 
+
 ![Design - 1](https://i.imgur.com/J7ynObj.png )
 
 ![Design - 2](https://i.imgur.com/nVy4jNM.png)
@@ -8,6 +10,16 @@
 ![Design - 3](https://i.imgur.com/HzHqi6y.png)
 
 ![Design - FINAL](https://i.imgur.com/qJsW2kk.png)
+
+The design was left alone as the Design Prototype was the next big deliverable, but as the showcase drew closer, the time had to make a decision on what to use for name tags and to represent the team so Momoka made a few mock ups for us. There was suggestion to make it so that the design would apply the T, M and Z letters intuitively, but as the first one looked like a bank logo, the next approach took a more interaction design/ general design style with a cursor, pen, and pencil to create the final logo.
+
+![Redesign #1](https://i.imgur.com/VIPeklb.png)
+
+![Redesign #2](https://i.imgur.com/2xPbCdM.png)
+
+![Redesign #3](https://i.imgur.com/9t2aZn1.png)
+
+![Redesign #4](https://i.imgur.com/0ditzOI.png)
 
 # Product Logo
 
@@ -38,9 +50,13 @@
 ![Logo #7](https://i.imgur.com/IhIy7mY.png)
 
 # Sticker Designs
+Initially a few phrases were found by Momoka and later had designs made from them:
 
-https://imgur.com/a/lQ1rLbg
+![Initial designs](https://i.imgur.com/mSH166k.png)
 
+These stickers were all examples of use of each colour in the palette and 5 were chosen as stickers as the re were certain printing requirements needed.
+
+![Sticker Design](https://i.imgur.com/AlBAIoj.png)
 
 # Poster Design 
 
