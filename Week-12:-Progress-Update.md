@@ -53,3 +53,10 @@ On top of Momoka’s efforts and designing of the 3D marker, the MarvelApp pages
 After last week, Rong was assigned to create the kickstarter video to best demonstrate the purpose and functionalities of our application while introducing the team behind the project. Rong and Momoka collaborated to write a script for the video as a voiceover, where a mix of original and online clips were placed in the video to best capture the essence of DuoBud and more importantly the script. The draft video was complete but required a few more shots to film and information to be inputted such as a run through of the digital application and the AR functionalities which required completion by the rest of the team.
  
 [Video Draft Link](https://drive.google.com/open?id=1fDZH4ORs54eA7V7C03IN3cEigOB5irkD)
+
+# Code Reference(s):
+Overview  |  Maps JavaScript API  |  Google Developers. (2018). Retrieved from https://developers.google.com/maps/documentation/javascript/tutorial
+
+Google Maps with Multiple Markers and Info Windows using JavaScript API V3 - CodexWorld. (2018). Retrieved from https://www.codexworld.com/google-maps-with-multiple-markers-using-javascript-api/
+
+Drink, F., Design, I., Models, F., Models, 3., Models, M., & Models, C. et al. (2018). free sonic 3d model. Retrieved from https://www.turbosquid.com/3d-models/free-sonic-3d-model/767696
