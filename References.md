@@ -33,7 +33,6 @@ Message icon -
 Freepik. (2018). Message notification background. [online] Available at: https://www.freepik.com/free-vector/message-notification-background_1307935.htm#term=message%20notification%20background&page=1&position=0  [Accessed 15 Oct. 2018].
 
 ## Marvel picture
-Reference:
 Asian man profile:
 Smith, N. (2017). profile picture circle - Google Search. [online] Google.com.au. Available at: https://www.google.com.au/search?rlz=1C5CHFA_enAU786AU786&biw=1260&bih=678&tbm=isch&sa=1&ei=g5bOW8DjKIyz9QPtn5lY&q=profile+picture+circle&oq=+profile+picture&gs_l=img.1.0.35i39k1l2j0j0i67k1j0l2j0i67k1j0l3.4065019.4067020.0.4068144.2.2.0.0.0.0.192.336.0j2.2.0....0...1c.1.64.img..0.2.334...0i30k1j0i5i30k1.0.rUSbSR4buTM#imgrc=KsG2-SbfuCUDwM:  [Accessed 15 Oct. 2018].
  
