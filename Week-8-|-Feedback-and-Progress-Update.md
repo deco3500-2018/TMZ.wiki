@@ -1,18 +1,18 @@
 # process update
 ### David:
 * **Completed:**  Idea iteration and create a list of functions that might be used on the prototype.
-* **To be ompleted:**  draw a paper prototype on digital form and export to pdf so that other team member could access it freely. Be ready to programming on an interactive map and chatting
+* **To be completed:**  draw a paper prototype on digital form and export to pdf so that other team member could access it freely. Be ready to programming on an interactive map and chatting
 
 ### Hamish:
 * **Completed:**   Idea iteration and create a list of functions, done part of exciting app research.
-* **To be ompleted:** looking at making wireframes, making the prototype on marvel.
+* **To be completed:** looking at making wireframes, making the prototype on marvel.
 
 ### Momoka:
 Done: Idea iteration and create a list of functions, facilitate things in detail such as  keep update progress on wiki, record down the ideas on paper so everyone could review it afterwards.
-* **To be ompleted:**  colour palette and logo design, do paper mock-up maybe discuss the positive and drawback and writing a video script
+* **To be completed:**  colour palette and logo design, do paper mock-up maybe discuss the positive and drawback and writing a video script
 ### Nemo:
 * **Completed:** Idea iteration and create a list of functions, user research from a guest perspective. Have done some interview of what the needs and wants of new immigration
-* **To be ompleted:**  writing a testing plan or testing the prototype from guest perspective plus video or research creating a high fidelity prototype in the end like deco2300
+* **To be completed:**  writing a testing plan or testing the prototype from guest perspective plus video or research creating a high fidelity prototype in the end like deco2300
  
 ![color_pattern](https://i.imgur.com/4lDNusF.png)
 ![color_pattern](https://i.imgur.com/wlXJEvs.png)
