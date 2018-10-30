@@ -27,8 +27,10 @@ David had set up a separate project on Glitch to start designing the map functio
 <p align="center">Figure 3: Final Design for Map Marker by Hamish</p>
 
 Styling the Map: As previously mentioned, it was discussed that our map was designed to have a unique appeal to our users and not mistake it for any other basic dynamic map from google maps. Therefore, styling the map with a user-selected colour scheme and adjusting the density of particular features to only show information that was necessary for our application.
- 
-![Styling Guide - Google Maps API](https://imgur.com/B1Vn7n7.jpg)
+
+<p align="center">
+  <img width="350" height="450"src="https://imgur.com/B1Vn7n7.jpg">
+</p>
 <p align="center">Figure 4: Styling guide for Google Maps (with re-adjusted density of features)</p>
 
 ![Styled Map for Google Maps](https://imgur.com/Zgh4C6e.jpg)
