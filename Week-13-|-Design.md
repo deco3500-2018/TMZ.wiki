@@ -14,3 +14,6 @@ Team Logo(FINAL)- Design 4 -
 
 ## Product Logo
 ![ProductLogo](https://i.imgur.com/yu3iWVm.png)
+
+## Sticker Designs
+Album - https://imgur.com/a/lQ1rLbg
