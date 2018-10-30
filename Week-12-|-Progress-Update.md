@@ -16,8 +16,9 @@ David had set up a separate project on Glitch to start designing the map functio
 
 [Custom Markers](https://developers.google.com/maps/documentation/javascript/custom-markers): Though this may not have been a core feature required for the map function, our team thought it’d be best to design a map and marker that users are able to uniquely identify with the product/application. From our user tests with our target audience (shown in Appendix), we were able to finalise a colour scheme and design for our overall application and thus implemented the design to our marker and map. David and Hamish collaborated on this part of the map functionality as Hamish utilised his strong graphic design skills and designed a custom marker suitable for our application.
 
-
-![Initial Draft Map Marker](https://imgur.com/kR8ioXu.jpg)
+<p align="center">
+  <img width="200" height="250" src="https://imgur.com/kR8ioXu.jpg">
+</p>
 <p align="center">Figure 2: Initial Draft Design of Map Marker by David</p>
 
 ![Final Design Map Marker](https://imgur.com/GYlvsZI.jpg)
