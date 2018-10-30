@@ -53,8 +53,15 @@ The team met during World Cafe under ‘Connecting over Distance’ and ‘Trust
 
 With the completed user testing, informed design decisions were made and applied to the Marvel App. The Google Map API was utilised alongside AR capabilities by use of glitch.com, a site that allows HTML, CSS, and Javascript files to be presented accordingly. The Duobud website is also hosted on glitch.com with an embedded version of the application and video so all digital promotional material are in one place.
 
+[Paper Prototype](https://i.imgur.com/pFspAIk.png)
+[Paper Prototype 2](https://i.imgur.com/MgPbEnF.png)
+> This paper prototype was based off generic chatting application designs. The usability was tested on this and further design decisions came with contextual interviews with colour palettes and logo preferences up for the user to choose.
+
 ![Initial Marvel Design](https://i.imgur.com/LytYQz3.png)
+> The initial Marvel design had usability testing applied with both guest and host target users
+
 ![Final Marvel Prototype](https://i.imgur.com/oe8XUZ5.png)
+> This is the final Marvel prototype that was used at the showcase.
 
 Certain limitations were that while this was a topic of much interest to the team, we weren’t able to learn anything new as it was an area that we experienced as individuals or people around us have experienced, i.e. the discrimination and acculturative stress that occurs while trying to assimilate into a country that will always identify you as a foreigner. Surprisingly, we did learn more about the way different people struggled, as we explored the space with assumptions that the assimilation process was similar to all immigrants, however it depended on the climate and access to certain types of people, which formed the purpose of the application. It was important that as the designers of the application, we were able to analyse the responses of users and not influence the design process with our own bias.
 
