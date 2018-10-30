@@ -6,6 +6,7 @@ We have come together to work on our project Duobud, a phone application that us
 
 View the following pages to have more insight into the work produced throughout the semester and our final product.
 
-Design Process Overview
-Promotional Material
-Our Final Prototype
+* [Design Process Overview](https://github.com/deco3500-2018/TMZ/wiki/Design-Process-Overview)
+* [Promotional Material](https://github.com/deco3500-2018/TMZ/wiki/Final-Promotional-Material-Design)
+* [Our Final Prototype](https://marvelapp.com/4757hg0)
+* [Our Final Website](https://deco3500-duobud.glitch.me)
