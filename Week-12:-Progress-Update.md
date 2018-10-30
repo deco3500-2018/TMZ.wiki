@@ -40,6 +40,8 @@ After the stand up, David was also assigned to work on the Augmented Reality (AR
 ![Test AR - Sonic2](https://i.imgur.com/SjZPA3n.jpg)
 <p align="center">Figure 7: Testing the AR capabilities on a Samsung S7 Edge using the Low Poly 3D Sonic the Hedgehog object with a DuoBud Logo as the target marker on paper</p>
 
+![Target Marker For AR](https://i.imgur.com/o7qLOk4.png)
+<p align="center">Figure 7.1: Target Marker (DuoBud Logo) for AR</p>
 
 On top of Momoka’s efforts and designing of the 3D marker, the MarvelApp pages were being iterated to best represent our application, in terms of design, functionality and navigation. From our updated user test results, our team decided to change the colour palette of our application to cater to the user’s requests and inputs on the application. Momoka then had redesigned and created drafts for team logo and application logo which would also would be printed on promotional materials such as stickers, brochures and conference poster. As previously discussed in Week 11’s progress update and stand up with the tutors, it was mentioned that David was taking on too much of the functionality side of the project, therefore Momoka decided to help and start the chat system functionality of the application.
  
