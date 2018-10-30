@@ -35,10 +35,10 @@ David discussed the core function of the mobile application.
 
 ![week8_1](https://i.imgur.com/asOmcVT.jpg)
 ![week8_2](https://i.imgur.com/vLpfdrZ.jpg)
-![color_pattern]([Imgur](https://i.imgur.com/wlXJEvs.png))
-![color_pattern][Imgur](https://i.imgur.com/wlXJEvs.png)
-![color_pattern](https://imgur.com/nXaXg2v)
-![color_pattern](https://imgur.com/6zLCbxF)
+![color_pattern](https://i.imgur.com/4lDNusF.png)
+![color_pattern](https://i.imgur.com/wlXJEvs.png)
+![color_pattern](https://i.imgur.com/nXaXg2v.png)
+![color_pattern](https://i.imgur.com/6zLCbxF.png)
 
 
 
