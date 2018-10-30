@@ -2,9 +2,9 @@
  
 ## Stand Up
 During Week 11, we had to present our completed work and explain our current status on any complications or issues throughout our team to the tutors. Each member explained their role and what was expected of them for the next couple of weeks leading up to the final presentation. The following was mentioned:
-### David:
-Completed: User tests of the Paper prototype and a few target audience surveys completed.
-To be completed: User tests of the Marvel Application/Target Audience to be completed, to focus on dynamic map functionality/AR functionality and possibly a dynamic chat where automated messages would respond
+* ### David:
+* Completed: User tests of the Paper prototype and a few target audience surveys completed.
+* To be completed: User tests of the Marvel Application/Target Audience to be completed, to focus on dynamic map functionality/AR functionality and possibly a dynamic chat where automated messages would respond
 
 ### Momoka:
 Completed: User tests of the Paper prototype and a few target audience surveys completed.
