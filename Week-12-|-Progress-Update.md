@@ -22,7 +22,7 @@ David had set up a separate project on Glitch to start designing the map functio
 <p align="center">Figure 2: Initial Draft Design of Map Marker by David</p>
 
 <p align="center">
-  <img width="200" height="250" src="ttps://imgur.com/GYlvsZI.jpg">
+  <img src="https://imgur.com/GYlvsZI.jpg">
 </p>
 <p align="center">Figure 3: Final Design for Map Marker by Hamish</p>
 
