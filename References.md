@@ -38,3 +38,10 @@ Smith, N. (2017). profile picture circle - Google Search. [online] Google.com.au
  
  Daniel’s profile:
 Fraser, D. (2018). profile. [online] Facebook. Available at: https://www.facebook.com/daniel.fraser.79/about?lst=100004054010800%3A100001071816222%3A1540874251  [Accessed 15 Oct. 2018].
+
+## Code (Map and AR)
+Overview  |  Maps JavaScript API  |  Google Developers. (2018). Retrieved from https://developers.google.com/maps/documentation/javascript/tutorial
+
+Google Maps with Multiple Markers and Info Windows using JavaScript API V3 - CodexWorld. (2018). Retrieved from https://www.codexworld.com/google-maps-with-multiple-markers-using-javascript-api/
+
+Drink, F., Design, I., Models, F., Models, 3., Models, M., & Models, C. et al. (2018). free sonic 3d model. Retrieved from https://www.turbosquid.com/3d-models/free-sonic-3d-model/767696
