@@ -43,3 +43,5 @@ KakaoTalk
 * Find Friends - Magnifying glass
 * Options- 3 dots
 * Settings - Cogwheel 
+
+![KakaoTalk](https://i.imgur.com/IhkIU8e.png)
