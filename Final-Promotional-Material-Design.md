@@ -15,3 +15,6 @@
 
 # Brochure
 ![Final Brochure](https://i.imgur.com/DeaZJTd.png)
+
+# Video
+[Video hyperlink]https://www.youtube.com/watch?v=ZpvtAKA496U
