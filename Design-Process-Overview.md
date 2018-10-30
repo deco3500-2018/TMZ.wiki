@@ -53,8 +53,8 @@ The team met during World Cafe under ‘Connecting over Distance’ and ‘Trust
 
 With the completed user testing, informed design decisions were made and applied to the Marvel App. The Google Map API was utilised alongside AR capabilities by use of glitch.com, a site that allows HTML, CSS, and Javascript files to be presented accordingly. The Duobud website is also hosted on glitch.com with an embedded version of the application and video so all digital promotional material are in one place.
 
-[Paper Prototype](https://i.imgur.com/pFspAIk.png)
-[Paper Prototype 2](https://i.imgur.com/MgPbEnF.png)
+![Paper Prototype](https://i.imgur.com/pFspAIk.png)
+![Paper Prototype 2](https://i.imgur.com/MgPbEnF.png)
 > This paper prototype was based off generic chatting application designs. The usability was tested on this and further design decisions came with contextual interviews with colour palettes and logo preferences up for the user to choose.
 
 ![Initial Marvel Design](https://i.imgur.com/LytYQz3.png)
