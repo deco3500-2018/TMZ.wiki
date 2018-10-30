@@ -10,7 +10,7 @@ David had set up a separate project on Glitch to start designing the map functio
  
 [Info Windows](https://developers.google.com/maps/documentation/javascript/infowindows): Implementing information windows when selecting different markers were important as each marker was inputted as a unique element and showed different hidden tips and details based on their location and the host who inputted it in.
 
-![Info Window - DuoBud](https://imgur.com/8SZmXLz.jpg)
+<div align="center">![Info Window - DuoBud](https://imgur.com/8SZmXLz.jpg)</div>
 <p align="center">Figure 1: Information Window of Hidden tip with Name of Place, Description, Host Rating and Host Name </p>
 
 [Custom Markers](https://developers.google.com/maps/documentation/javascript/custom-markers): Though this may not have been a core feature required for the map function, our team thought it’d be best to design a map and marker that users are able to uniquely identify with the product/application. From our user tests with our target audience (shown in Appendix), we were able to finalise a colour scheme and design for our overall application and thus implemented the design to our marker and map. David and Hamish collaborated on this part of the map functionality as Hamish utilised his strong graphic design skills and designed a custom marker suitable for our application.
