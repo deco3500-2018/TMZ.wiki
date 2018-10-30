@@ -56,9 +56,10 @@ Relatively this would be an example what would be contained under the headings. 
 ## Poster FINAL 
 This final poster there was some adjustment relating to the colour scheme and the positioning of content. Team decided our current colour scheme didn’t contrast well with each other, which didn’t make the content stand out and made it hard to see. Positioning of the content; swapped Design Process and Features around because feels like it would make sense of the Feature is the in the center of the poster which would make the first thing the viewer would see. Content in the center is on a triangle background is pointing to the Duobud app on the phone, referring that theses content related closely to the app.
 
+![Poster_FINAL](https://i.imgur.com/UxRyKAi.png)
+
 # Website 
 https://deco3500-duobud.glitch.me 
 
 # Video
 https://www.youtube.com/watch?v=ZpvtAKA496U 
-![Poster_FINAL](https://i.imgur.com/UxRyKAi.png)
