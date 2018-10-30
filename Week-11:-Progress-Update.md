@@ -3,20 +3,20 @@
 ## Stand Up
 During Week 11, we had to present our completed work and explain our current status on any complications or issues throughout our team to the tutors. Each member explained their role and what was expected of them for the next couple of weeks leading up to the final presentation. The following was mentioned:
 ### David:
-* Completed: User tests of the Paper prototype and a few target audience surveys completed.
-* To be completed: User tests of the Marvel Application/Target Audience to be completed, to focus on dynamic map functionality/AR functionality and possibly a dynamic chat where automated messages would respond
+* **Completed:** User tests of the Paper prototype and a few target audience surveys completed.
+* **To be completed:** User tests of the Marvel Application/Target Audience to be completed, to focus on dynamic map functionality/AR functionality and possibly a dynamic chat where automated messages would respond
 
 ### Momoka:
-* Completed: User tests of the Paper prototype and a few target audience surveys completed.
-* To be completed: User tests of the Marvel Application/Target Audience to be completed, designing the team logo that best represents the product/application, designing stickers for promotional purposes for the final showcase, assist Hamish and Nemo with the conference poster and kickstarter video but to mainly focus on iterating the Marvel application for the final prototype.
+* **Completed:** User tests of the Paper prototype and a few target audience surveys completed.
+* **To be completed:** User tests of the Marvel Application/Target Audience to be completed, designing the team logo that best represents the product/application, designing stickers for promotional purposes for the final showcase, assist Hamish and Nemo with the conference poster and kickstarter video but to mainly focus on iterating the Marvel application for the final prototype.
 
 ### Hamish:
-* Completed: User tests of the Paper prototype and a few target audience surveys completed.
-* To be completed: User tests of the Marvel Application/Target Audience to be completed and; designing/creating the conference poster and the website  that will help communicate the concept to our audience on the final showcase.
+* **Completed:** User tests of the Paper prototype and a few target audience surveys completed.
+* **To be completed:** User tests of the Marvel Application/Target Audience to be completed and; designing/creating the conference poster and the website  that will help communicate the concept to our audience on the final showcase.
 
 ### Rong:
-* Completed: User tests of the Paper prototype and a few target audience surveys completed.
-* To be completed: User tests of the Marvel Application/Target Audience to be completed and; to plan, film and edit the promotional kickstarter video that captures the problem space, the solution, the concept and the different implemented functionalities
+* **Completed:** User tests of the Paper prototype and a few target audience surveys completed.
+* **To be completed:** User tests of the Marvel Application/Target Audience to be completed and; to plan, film and edit the promotional kickstarter video that captures the problem space, the solution, the concept and the different implemented functionalities
 
 From our stand up with Daniel and Craig (tutors of DECO3500), we were presented with a dilemma where only one of four members was working on the functionality of the application and the rest were on promotional materials. The problem started because we thought it’d be best to work on everyone’s strengths, however it is important for each member to practice their weaknesses and try different aspects of design when the time presented itself.
  
