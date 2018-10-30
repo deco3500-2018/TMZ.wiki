@@ -76,10 +76,8 @@ Nemo completed the video by herself and wrote up the user testing that would lat
 
 # References
 
-​Bettina Ribes-Gil. “Immigration and Language.” Multilingual Living, November 13, 2011.
-http://www.multilingualliving.com/2011/11/13/immigration-and-language/
+Pumariega, A., Rothe, E. and Pumariega, J. (2005). Mental Health of Immigrants and Refugees. Community Mental Health Journal, [online] 41(5), pp.581-597. Available at: https://doi.org/10.1007/s10597-005-6363-1 [Accessed 7 Aug. 2018]. 
 
-​Pyke and Dang. “‘FOB’ and ‘Whitewashed’: Identity and Internalized Racism Among Second Generation Asian Americans.” Qualitative Sociology 26, no. 2 (June 1, 2003): 147–72. https://doi.org/10.1023/A:1022957011866.
+Pyke, K. and Dang, T. (2003). ‘FOB’ and ‘Whitewashed’: Identity and Internalized Racism Among Second Generation Asian Americans. Qualitative Sociology, [online] 26(2), pp.147-172. Available at: https://doi.org/10.1023/A:1022957011866 [Accessed 16 Aug. 2018].
 
-​Pumariega, Andrés J., Eugenio Rothe, and JoAnne B. Pumariega. “Mental Health of Immigrants and Refugees.” Community Mental Health Journal 41, no. 5 (October 1, 2005): 581–97. https://doi.org/10.1007/s10597-005-6363-1.
-
+Ribes-Gil, B. (2011). Immigration and Language. [online] Multilingual Living. Available at: http://www.multilingualliving.com/2011/11/13/immigration-and-language/ [Accessed 12 Aug. 2018].
