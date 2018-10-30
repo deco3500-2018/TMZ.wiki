@@ -3,6 +3,11 @@ During Week 9, we had to do a standup of our current design process, with protot
 
 What our goals for the next stand-up is to convert the paper prototype to marvel app, and change the design around the feedback we have gotten from user testing and observations, at the moment we split the team and in two, so one duo focusing on user testing for the next checkpoint and other start on finalising the user testing and start on the final marvel interface and functionalities. Mainly design items, for week 11 & 12 are promotional materials that needs to be concept and logo for our application to be decided.
 
+## Paper Prototype
+![Thumbs](https://i.imgur.com/FBvzyPi.jpg)
+
+![Thumbs](https://i.imgur.com/tF891yf.jpg)
+
 ## Existing Application Research
 Comparisons of different interfaces around the world that’ll will be beneficial to our design decision towards our prototype interface. Why decided on do research on other apps? Since our app’s audience will be based for international use; e.g. mainly tourists & migrants. Providing a solid research to backup our choices of visual design, and to keep consistency across the apps so there isn’t any confusing when host or the guest uses our app, due to cultural misunderstanding. Below are some research was done that contribute to our understanding apps in a different culture. 
 
