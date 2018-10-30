@@ -11,3 +11,6 @@ Team Logo- Design 3 -  ![Design - 3](https://i.imgur.com/HzHqi6y.png)
 Team Logo(FINAL)- Design 4 - 
 
 ![Design - FINAL](https://i.imgur.com/qJsW2kk.png)
+
+## Product Logo
+![ProductLogo](https://i.imgur.com/yu3iWVm.png)
