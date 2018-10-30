@@ -45,3 +45,26 @@ KakaoTalk
 * Settings - Cogwheel 
 
 ![KakaoTalk](https://i.imgur.com/IhkIU8e.png)
+
+### Summary of Analysis
+Most of the messenger apps contains basic universal icons
+* Messenger - Speech Bubble
+* Contacts - Person
+* Phone calls - Phone
+* Options - Three Dots
+* Settings - Cogwheel
+* Home - House
+
+## Existing Solutions
+LikeALocal 
+  + Easy way to find tips from real locals. Good for travellers.
+  - Does not communicate well with non-english speaking users
+
+SpottedByLocals/Localeur
+  + Tips from locals with a location-based system identifying nearby ‘suggested’ areas.
+  - Lack of translation/communication with non-english speaking users.
+
+Language Chatting Apps (Hellotalk, DuoLingo etc.)
+  + All users are able to understand each other despite cultural barrier through translation technology.
+  - Users may respond to a different method of communication (pictures, gifs, memes, maps, etc.)
+
