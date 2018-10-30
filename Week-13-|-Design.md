@@ -1,6 +1,6 @@
 # Promotional Material and General Design
 ## Team Logo
-Team Logo- Design 1 -  ![Design - 1](https://i.imgur.com/J7ynObj.png)
+Team Logo- Design 1 -  ![Design - 1](https://i.imgur.com/J7ynObj.png )
 
 Team Logo- Design 2 - 
 
