@@ -33,12 +33,14 @@ Styling the Map: As previously mentioned, it was discussed that our map was desi
  
 After the stand up, David was also assigned to work on the Augmented Reality (AR) functionality of the project. There were many complications discussed in the previous week about the compatibilities of IOS and Android devices, but we had finalised on the designing the AR function only on an Android device due to difficulties with cross-platforming and designing on IOS devices (discussed in the practicals from the tutors). The initial stages of developing the AR functionality was difficult since most of the devices David worked with had no webcam or the mobile device wouldn’t simply connect therefore running the Unity projects required building the project and installing the .apk files onto the device for trial tests. To test the functionality of the device with AR compatibilities, we found online resources that would allow us to view augmented reality objects. We found a Low Poly 3D Sonic the Hedgehog object that would be attached to our product logo/target marker set up on Vuphroia’s online database and Unity. Once we knew the AR functionality was working, David and Momoka collaborated to design a 3D marker that would uniquely identify with our application and display a hidden tip on its surface.
 
+
 ![Test AR - Sonic1](https://i.imgur.com/Mu1ALZ7.jpg)
 <p align="center">Figure 6: Testing the AR capabilities on a Samsung S7 Edge using the Low Poly 3D Sonic the Hedgehog object with a DuoBud Logo as the target marker on a computer monitor screen</p>
 
 ![Test AR - Sonic2](https://i.imgur.com/SjZPA3n.jpg)
 <p align="center">Figure 7: Testing the AR capabilities on a Samsung S7 Edge using the Low Poly 3D Sonic the Hedgehog object with a DuoBud Logo as the target marker on paper</p>
  
+![Figure 7.1 Image Target](blob:https://imgur.com/8a599278-0f07-4915-a7ff-34a407ab9a62.jpg)
 On top of Momoka’s efforts and designing of the 3D marker, the MarvelApp pages were being iterated to best represent our application, in terms of design, functionality and navigation. From our updated user test results, our team decided to change the colour palette of our application to cater to the user’s requests and inputs on the application. Momoka then had redesigned and created drafts for team logo and application logo which would also would be printed on promotional materials such as stickers, brochures and conference poster. As previously discussed in Week 11’s progress update and stand up with the tutors, it was mentioned that David was taking on too much of the functionality side of the project, therefore Momoka decided to help and start the chat system functionality of the application.
  
 ![image3](https://i.imgur.com/AlBAIoj.png)
