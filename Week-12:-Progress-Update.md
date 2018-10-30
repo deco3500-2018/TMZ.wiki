@@ -7,13 +7,15 @@ Hamish had set up the first project on Glitch (named [deco3500-duobud](https://d
 David had set up a separate project on Glitch to start designing the map functionality of the project which involved utilising the [Google Maps JavaScript API.](https://developers.google.com/maps/documentation/javascript/tutorial) The resources presented through the Google Maps Platform demonstrated all the necessary work and information required to complete the map functionality for DuoBud. It was as simple as following the instructions and selecting the necessary features that were to be implemented into the application, in order to effectively showcase the proposed functions from our [Concept Proposal](https://github.com/deco3500-2018/TMZ/wiki/Concept-Proposal). Features that were essential to the map functionality were:
  
 [Adding a Map with Multiple Markers](https://www.codexworld.com/google-maps-with-multiple-markers-using-javascript-api/): There were many tutorials on how to implement a single marker on a map, but it was important for us to showcase multiple markers to demonstrate the level of interaction between guest and multiple hosts (1:M). This function was important for our demonstration as it shows the user is able to view different markers at different locations around a certain radius to their current location.  
- 
+  
 [Info Windows](https://developers.google.com/maps/documentation/javascript/infowindows): Implementing information windows when selecting different markers were important as each marker was inputted as a unique element and showed different hidden tips and details based on their location and the host who inputted it in.
 
-<div align="center">![Info Window - DuoBud](https://imgur.com/8SZmXLz.jpg)</div>
+![Info Window - DuoBud](https://imgur.com/8SZmXLz.jpg)
 <p align="center">Figure 1: Information Window of Hidden tip with Name of Place, Description, Host Rating and Host Name </p>
 
+
 [Custom Markers](https://developers.google.com/maps/documentation/javascript/custom-markers): Though this may not have been a core feature required for the map function, our team thought it’d be best to design a map and marker that users are able to uniquely identify with the product/application. From our user tests with our target audience (shown in Appendix), we were able to finalise a colour scheme and design for our overall application and thus implemented the design to our marker and map. David and Hamish collaborated on this part of the map functionality as Hamish utilised his strong graphic design skills and designed a custom marker suitable for our application.
+
 
 ![Initial Draft Map Marker](https://imgur.com/kR8ioXu.jpg)
 <p align="center">Figure 2: Initial Draft Design of Map Marker by David</p>
