@@ -1,0 +1,3 @@
+Mid semester break was a chance for the team to relax and try to get some work done. The peer assessment came out but talking with the team, everyone seemed to be very happy working with each other.
+
+With the user testing compiled by Nemo and Momoka, we did take a break and do some small user testing of the paper prototype, which isn’t enough to form any design decisions. Our main focus is to work hard towards our mid semester exams and other assessments that have deliverables coming up in the next week. Although DECO3500 is very low priority, we have planned next week as a time for us to jump start ourselves towards having an MVP.
