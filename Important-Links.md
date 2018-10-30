@@ -1,5 +1,4 @@
-This is where we can put information about design decisions etc
-
+These links were suggested to the team in a practical and recorded for future use. Glitch was one site that was very important for the prototype, alongside Marvel where we ran most of our designs.
 
 ## Mock Ups
 * [Sketch](https://sketchapp.com)
