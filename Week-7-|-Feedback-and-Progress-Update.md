@@ -13,6 +13,8 @@ This going to be a challenge as there will be significant of work to refine the 
 ## Documentation (conceptual proposal)
 The concept proposal is due very soon and is going through completion. It's the first group assessment since we formed the group. The team have had experience with the Scrum framework, and while it is very effective, we felt that it may not be the most appropriate tool as we all identify by our own skills, experiences, and strengths, rather than just being a "developer". We discovered that we are all currently studying different majors, with Nemo being a postgraduate student in interaction design, David with a major of software design, Hamish in multimedia, and Momoka in user experience. While we have many courses that are similar, it is a strength that we have had different experiences as well as understand the expectations of the criteria in various fields, i.e. design, writing, programming, and further design thinking. By completing the concept proposal, we had a better understanding of the domain issue, and we are ready to start working on deliverables.
 
+![color_pattern](https://i.imgur.com/VxRtYeJ.jpg)
+
 ## Planned tasks and reflection/concern
 As discussed in our concept proposal, we have a general timeline of what we should have done every week.  By following the timeline, we clarified that we have the initial requirements of planning the functions on the paper prototype and start to design the design element.
  
