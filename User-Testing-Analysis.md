@@ -276,6 +276,7 @@ Results came that majority users wants finding a host on the contact page, some 
 Majority of testing results came back that most of them wanted a dictionary of some sort, that shows description of the culture and slangs. Rating system.
 
 **Are there any additional suggestions? **
+
 There was no additional suggestion, besides that the questionnaire is too long
 
 
@@ -285,7 +286,7 @@ There was mixed opinions about 50% say yes and other no.
 
 **Which colour palette do you prefer?**
 
-Most users prefered #3/top right. #4 is close to first
+Most users preferred #3/top right. #4 is close to first
 
 **Do you feel our logo is representative of two users conversing?**
 
