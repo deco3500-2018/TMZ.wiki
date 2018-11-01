@@ -1,6 +1,6 @@
 Completed on the 30th of October 2018
 
-#Questions
+# Questions
 
 View the questions in [User Testing | Application](https://github.com/deco3500-2018/TMZ/wiki/User-Testing-%7C-Application) and [User Testing | Target Audience](https://github.com/deco3500-2018/TMZ/wiki/User-Testing-%7C-Target-Audience).
 
@@ -296,9 +296,10 @@ Majority said the logo represents two users conversing
 Refer to the Excel Spreadsheets for the raw data as provided by each user.
 
 [User Testing | Target Audience (Responses)](https://docs.google.com/spreadsheets/d/127fmpJtOzWjbuV2X_pQ1j1qtmCz4K4zTdbEMWXl83PU/edit?usp=sharing)
+
 [User Testing | Application (Responses)](https://docs.google.com/spreadsheets/d/19JVlGV6Fl7lCWqQWI-5rh2RCf4gZWZ7JGbsId0CuJFo/edit?usp=sharing)
 
-#References
+# References
 Pyke, K. and Dang, T. (2003). ‘FOB’ and ‘Whitewashed’: Identity and Internalized Racism Among Second Generation Asian Americans. Qualitative Sociology, [online] 26(2), pp.147-172. Available at: https://doi.org/10.1023/A:1022957011866 [Accessed 16 Aug. 2018].
 
 Ribes-Gil, B. (2011). Immigration and Language. [online] Multilingual Living. Available at: http://www.multilingualliving.com/2011/11/13/immigration-and-language/ [Accessed 12 Aug. 2018].
